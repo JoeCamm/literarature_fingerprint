@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Books / generated ebooks, exports
+books/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Env files
+.env
+.env.*
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
